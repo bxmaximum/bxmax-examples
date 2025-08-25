@@ -1,0 +1,125 @@
+
+.recent-purchases {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.recent-purchases__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.recent-purchases__title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+.recent-purchases__live-indicator {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    color: #666;
+    font-weight: 500;
+}
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+    background: #ff4757;
+    border-radius: 50%;
+    margin-right: 6px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+.purchase-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f8f8f8;
+    animation: slideIn 0.3s ease-out;
+}
+
+.purchase-item:last-child {
+    border-bottom: none;
+}
+
+.purchase-item__content {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.purchase-item__text {
+    display: flex;
+    flex-direction: column;
+}
+
+.purchase-item__link {
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    margin-bottom: 2px;
+    transition: color 0.2s;
+}
+
+.purchase-item__link:hover {
+    color: #667eea;
+}
+
+.purchase-item__time {
+    font-size: 12px;
+    color: #7f8c8d;
+}
+
+.purchase-item__time-ago {
+    font-size: 11px;
+    color: #95a5a6;
+    font-style: italic;
+}
+
+.recent-purchases__empty {
+    text-align: center;
+    color: #95a5a6;
+    font-style: italic;
+    padding: 20px 0;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.purchase-item.new {
+    background: linear-gradient(90deg, #fff3cd 0%, #fff 100%);
+    border-left: 4px solid #ffc107;
+    padding-left: 16px;
+    animation: highlight 0.5s ease-out;
+}
+
+@keyframes highlight {
+    0% { background: #fff3cd; }
+    100% { background: linear-gradient(90deg, #fff3cd 0%, #fff 100%); }
+}
