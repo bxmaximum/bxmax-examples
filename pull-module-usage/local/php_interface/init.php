@@ -11,6 +11,18 @@ EventManager::getInstance()->addEventHandler(
     'initPullForGuests'
 );
 
+EventManager::getInstance()->addEventHandler(
+    'main',
+    'OnProlog',
+    'initPullForGuests'
+);
+
+EventManager::getInstance()->addEventHandler(
+    "sale",
+    "OnSaleOrderSaved",
+    "onSaleOrderSaved"
+);
+
 function initPullForGuests()
 {
     global $USER;
