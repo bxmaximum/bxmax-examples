@@ -2,7 +2,7 @@ BX.ready(function() {
     const purchasesList = document.getElementById('purchases-list');
 
     BX.PULL.subscribe({
-        moduleId: 'vendor.recent-purchases',
+        moduleId: 'bxmax.recent-purchases',
         command: 'purchase.completed',
         callback: function(data) {
             if (data && data.name && data.url) {

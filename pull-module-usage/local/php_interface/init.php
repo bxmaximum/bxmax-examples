@@ -56,7 +56,7 @@ function onSaleOrderSaved($event)
 
         if (!empty($product)) {
             \Bitrix\Pull\Event::add(\Bitrix\Pull\Event::SHARED_CHANNEL, [
-                'module_id' => 'vendor.recent-purchases',
+                'module_id' => 'bxmax.recent-purchases',
                 'command' => 'purchase.completed',
                 'params' => [
                     'id' => $product['ID'],
